@@ -1,0 +1,35 @@
+{
+    "name": "ComfyUI",
+    "trayTitle": "ComfyUI - Click to start",
+    "icon": {
+        "path": "icon.png",
+        "color": [73, 109, 137],
+        "text": "C",
+        "textColor": [255, 255, 255]
+    },
+    "menu": {
+        "items": [
+            {
+                "label": "ComfyUI",
+                "command": "node start_comfyui.js",
+                "workingDir": "D:/Applications/ComfyUI",
+                "longRunning": true,
+                "default": true
+            },
+            {
+                "label": "separator"
+            },
+            {
+                "label": "ComfyUI Dir",
+                "command": "explorer D:/Applications/ComfyUI"
+            },
+            {
+                "label": "separator"
+            },
+            {
+                "label": "Quit",
+                "action": "quit"
+            }
+        ]
+    }
+}
